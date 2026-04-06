@@ -51,36 +51,34 @@ function Projects () {
 
         {
             title: "Modern Coffee Shop Design",
-            description: "Created a ",
+            description: "Designed a modern coffee shop layout that balanced visual appeal with efficient space planning. Incorporated indoor and outdoor seating, lounge areas, and human-centered design principles to support both social interaction and individual use.",
             link:"https://app.sketchup.com/share/tc/northAmerica/X9Kolvr7pIM?source=web&stoken=MFU1Ac_JwsatJ5WvGDIJlQgclzD2aiJ4hLypoy7n-VVHc27ZwG-Cv-5KFMCZQ0SZ",
         },
         {
             title: "Clock Tower – 3D Modeling",
-            description: "Created an end-to-end Spotify mood-based playlist generator",
+            description: "Created a detailed 3D clock tower model to study architectural form, proportion, and scale. Applied rendering techniques to strengthen visual presentation and communicate design intent effectively.",
             link: "https://app.sketchup.com/share/tc/northAmerica/X9Kolvr7pIM?source=web&stoken=MFU1Ac_JwsatJ5WvGDIJlQgclzD2aiJ4hLypoy7n-VVHc27ZwG-Cv-5KFMCZQ0SZ",
         },
         {
             title: "3 - Story Residential Building",
-            description: "Long-term startup/passion project, creating video games with my co-founder",
+            description: "Developed floor plans and elevations for a three-story residential building in AutoCAD. Translated architectural concepts into accurate technical drawings with strong attention to layout, circulation, and vertical planning.",
         },
         {
             title: "College Welcome Center",
-            description: "I created a college welcome center for Fullerton College with many different rooms including , bookstore, cafe, study areas, theater , lobby , admissions offices I had made it two floors to add extra amount of space and I had also added a lot of windows to let the natural light come in.",
+            description: "Designed a two-story welcome center for Fullerton College to support a broad range of student services. Integrated key spaces including a bookstore, café, study areas, theater, lobby, and admissions offices to create a functional and student-centered environment.",
             link: "https://app.sketchup.com/share/tc/northAmerica/plQhD3w2hCU?source=web&stoken=wapDdCXDhtQyagKWl_93n7pKEXAK0EisjUOS9hxs0LjOD6sUjsxtuQqx4yryc-0g",
         },
         {
             title: "Malibu Beach House",
-            description: "For the Malibu beach house I was assigned to rebuild and make my own beach house as if I had been making real floor plans to rebuild the houses that had burned down in the Pailsades fire. For my house I wanted to go for a more modern look that has a lot of openings for light and have the top half of the house be open so anyone walking along the beach can look in and on the bottom floor I had placed the bedrooms",
+            description: "Designed a modern Malibu beach house concept as part of a rebuilding project modeled on post-fire reconstruction in the Palisades. Developed a light-focused floor plan with an open upper level to maximize ocean views and natural light, while placing bedrooms on the lower floor for privacy and functionality.",
             link: "https://app.sketchup.com/share/tc/northAmerica/Q5H5tyNf-u8?source=web&stoken=jZrCN9oFDK66gZcfgUztCseuhnLqRMTdZ3XFdaHqMDNhlIrnEL3ZCljO9h4PBxjA",
         },
         {
             title: "Floor plans (labeled) ",
-            description: "For this project I had to make floor plans along with making exterior elevations in auto cad ",
+            description: "Utilizsed AutoCAD to create floor plants and exterior elevators.",
             link: "https://app.sketchup.com/share/tc/northAmerica/Q5H5tyNf-u8?source=web&stoken=jZrCN9oFDK66gZcfgUztCseuhnLqRMTdZ3XFdaHqMDNhlIrnEL3ZCljO9h4PBxjA",
         },
     ];
-
-    const projectsIntro = "Here is a list of projects that I'm most proud of, ranging from end-to-end full stack development to AI/ML and data science. I’ll be adding more over time.";
 
     return (
         <div className="projects-container">
