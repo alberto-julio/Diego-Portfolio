@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/Diego-Portfolio/static/css/main.ab89ddaf.css",
+    "main.js": "/Diego-Portfolio/static/js/main.82b3c5b2.js",
+    "static/js/453.04c8fa66.chunk.js": "/Diego-Portfolio/static/js/453.04c8fa66.chunk.js",
+    "static/media/gayboi.png": "/Diego-Portfolio/static/media/gayboi.a6433f1871b466bc7c64.png",
+    "static/media/clocktower.jpg": "/Diego-Portfolio/static/media/clocktower.f6b7288451cb12b6b652.jpg",
+    "static/media/logo.svg": "/Diego-Portfolio/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/Diego-Portfolio/index.html",
+    "main.ab89ddaf.css.map": "/Diego-Portfolio/static/css/main.ab89ddaf.css.map",
+    "main.82b3c5b2.js.map": "/Diego-Portfolio/static/js/main.82b3c5b2.js.map",
+    "453.04c8fa66.chunk.js.map": "/Diego-Portfolio/static/js/453.04c8fa66.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ab89ddaf.css",
+    "static/js/main.82b3c5b2.js"
+  ]
+}
